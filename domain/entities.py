@@ -1,3 +1,4 @@
+# Definición de modelos de datos para SKIN AI
 from pydantic import BaseModel, Field
 from typing import List, Literal
 
