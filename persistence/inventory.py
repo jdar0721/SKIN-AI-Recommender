@@ -7,15 +7,13 @@ import csv
 
 
 class Inventory:
-    """
-    Gestiona la conexión con la base de datos MySQL (XAMPP)
-    y toda la lógica de inventario, ventas, y CRUD.
-    """
+
+
 
     def __init__(self):
         # 1. Conexión a la Base de Datos XAMPP
         try:
-            # Usamos 'utf8mb4' para soporte completo de caracteres especiales
+            # Conexión persistente con soporte UTF-8
             self.db = mysql.connector.connect(
                 host="localhost",
                 user="root",
