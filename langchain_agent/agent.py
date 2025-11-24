@@ -21,7 +21,7 @@ class RecommenderAgent:
     def __init__(self):
         gemini_llm = ChatGoogleGenerativeAI(
             model="gemini-2.5-flash",
-            temperature=0.1,
+            temperature=0.1, temperature=0.1, # Baja temperatura para respuestas precisas
             api_key=GEMINI_API_KEY
         )
         self.llm = gemini_llm
