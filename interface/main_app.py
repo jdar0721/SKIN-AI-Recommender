@@ -9,6 +9,8 @@ sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
 from langchain_agent.agent import RecommenderAgent
 from domain.entities import SkinType, Concern
 
+# Configuración de la interfaz gráfica en Streamlit
+
 st.set_page_config(
     page_title="SKIN | Asistente de Ventas IA",
     layout="wide",
