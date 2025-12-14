@@ -1,0 +1,201 @@
+VentaID;NombreCliente;EmailCliente;NombreProducto;Cantidad;PrecioUnitario;FechaVenta
+1;Milagros Georgina Arribas Osuna;eballester@example.com;Serum de Vitamina C Pura;1;45.99;2025-11-09 22:54:11
+2;Trini Beltran Sobrino;urevilla@example.org;Contorno de Ojos Anti-edad;1;55.00;2025-11-11 05:31:33
+3;Fernando Molina Arnaiz;nicanor00@example.net;Mascarilla de Arcilla Detox;1;20.25;2025-11-04 18:36:57
+4;Carmelita Mena Mosquera;belenlosa@example.net;Mascarilla de Arcilla Detox;1;20.25;2025-11-06 06:56:07
+5;Pilar Gabriela Sevillano Villar;ruperto15@example.org;Crema Hidratante Nocturna;1;32.75;2025-11-17 17:22:43
+6;Natalio Linares Zorrilla;suarezpiedad@example.net;Protector Solar F50 Mineral;1;28.00;2025-11-15 11:24:42
+7;Dolores Calatayud Luján;abadfebe@example.net;Protector Solar F50 Mineral;1;28.00;2025-11-09 16:10:58
+8;Pilar Gabriela Sevillano Villar;ruperto15@example.org;Contorno de Ojos Anti-edad;1;55.00;2025-11-09 02:52:33
+9;Eduardo Lumbreras Cuéllar;josefapozo@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-10-26 07:24:55
+10;Débora Irene Puerta Rivera;cabezasgerardo@example.net;Serum de Vitamina C Pura;1;45.99;2025-11-20 16:43:47
+11;Noé Oliver Cabo;oterosarita@example.com;Base de Maquillaje Glow;1;25.00;2025-11-15 11:57:07
+12;Sergio Baquero Morán;palmira61@example.org;Base de Maquillaje Glow;1;25.00;2025-11-18 15:03:13
+13;Francisca Gelabert Goicoechea;bzamora@example.com;Protector Solar F50 Mineral;1;28.00;2025-10-24 18:36:11
+14;Nico Cadenas-Alberto;hroldan@example.org;Mascarilla de Arcilla Detox;1;20.25;2025-11-12 22:28:26
+15;Erasmo López Sobrino;blanchvictoria@example.org;Serum de Vitamina C Pura;1;45.99;2025-11-04 22:21:43
+16;Jordán del Carbajo;jeronimosalvador@example.com;Base de Maquillaje Glow;1;25.00;2025-11-19 17:34:53
+17;Encarna Barriga-Valle;mirandaluis-miguel@example.com;Limpiador Facial de Agua;1;15.50;2025-11-07 10:09:08
+18;Jordán del Carbajo;jeronimosalvador@example.com;Crema Hidratante Nocturna;1;32.75;2025-11-08 20:10:26
+19;Encarna Barriga-Valle;mirandaluis-miguel@example.com;Crema Hidratante Nocturna;1;32.75;2025-11-03 03:13:50
+20;Fernando Molina Arnaiz;nicanor00@example.net;Crema Hidratante Nocturna;1;32.75;2025-11-16 21:13:08
+21;Débora Irene Puerta Rivera;cabezasgerardo@example.net;Mascarilla de Arcilla Detox;1;20.25;2025-10-28 09:12:33
+22;Inmaculada Aguilera Viñas;vrueda@example.com;Bálsamo Labial de Miel;1;8.50;2025-11-05 02:50:07
+23;Débora Irene Puerta Rivera;cabezasgerardo@example.net;Mascarilla de Arcilla Detox;1;20.25;2025-10-26 14:12:04
+24;Candelario Arias Mayol;lucasanguita@example.com;Contorno de Ojos Anti-edad;1;55.00;2025-10-27 04:46:50
+25;Ainara Blazquez;mgalvan@example.org;Mascarilla de Arcilla Detox;1;20.25;2025-11-16 19:35:34
+26;Noé Oliver Cabo;oterosarita@example.com;Limpiador Facial de Agua;1;15.50;2025-10-30 14:57:56
+27;Camilo Criado;santiagojosefina@example.com;Bálsamo Labial de Miel;1;8.50;2025-10-27 22:32:36
+28;Susanita Garcés Esteve;pzurita@example.net;Bálsamo Labial de Miel;1;8.50;2025-11-16 23:37:36
+29;Rufino Corral Múgica;rupertocarrion@example.net;Protector Solar F50 Mineral;1;28.00;2025-11-17 01:48:53
+30;Natalio Linares Zorrilla;suarezpiedad@example.net;Esencia de Ácido Hialurónico;1;38.40;2025-11-16 10:38:47
+31;Jordán del Carbajo;jeronimosalvador@example.com;Limpiador Facial de Agua;1;15.50;2025-10-29 13:22:01
+32;Dolores Calatayud Luján;abadfebe@example.net;Base de Maquillaje Glow;1;25.00;2025-10-31 08:30:46
+33;Guillermo de Gomez;encarnita35@example.net;Esencia de Ácido Hialurónico;1;38.40;2025-11-05 21:44:27
+34;Débora Irene Puerta Rivera;cabezasgerardo@example.net;Mascarilla de Arcilla Detox;1;20.25;2025-10-30 13:17:50
+35;Rufino Corral Múgica;rupertocarrion@example.net;Crema Hidratante Nocturna;1;32.75;2025-11-17 18:33:31
+36;Inmaculada Aguilera Viñas;vrueda@example.com;Serum de Vitamina C Pura;1;45.99;2025-11-20 07:35:51
+37;Natalio Linares Zorrilla;suarezpiedad@example.net;Limpiador Facial de Agua;1;15.50;2025-11-20 18:11:52
+38;Benito Palau Quintero;luisinamarino@example.net;Bálsamo Labial de Miel;1;8.50;2025-11-04 05:04:04
+39;Eduardo Lumbreras Cuéllar;josefapozo@example.com;Mascarilla de Arcilla Detox;1;20.25;2025-11-17 08:31:46
+40;Inmaculada Aguilera Viñas;vrueda@example.com;Serum de Vitamina C Pura;1;45.99;2025-10-27 08:19:29
+41;Calixto Mora Salvador;ilujan@example.org;Crema Hidratante Nocturna;1;32.75;2025-10-26 19:58:44
+42;Isaac Navarrete-Pallarès;wsolis@example.com;Crema Hidratante Nocturna;1;32.75;2025-11-06 05:46:58
+43;Francisca Gelabert Goicoechea;bzamora@example.com;Bálsamo Labial de Miel;1;8.50;2025-11-02 13:45:03
+44;Guillermo de Gomez;encarnita35@example.net;Contorno de Ojos Anti-edad;1;55.00;2025-11-03 10:10:19
+45;Jenny Borrás Carlos;hgarzon@example.net;Contorno de Ojos Anti-edad;1;55.00;2025-11-06 08:22:48
+46;Tere Pablo Saavedra;yperello@example.net;Base de Maquillaje Glow;1;25.00;2025-11-20 08:46:14
+47;Leopoldo Pizarro Salom;abascalagata@example.com;Contorno de Ojos Anti-edad;1;55.00;2025-11-07 05:43:18
+48;Camilo Criado;santiagojosefina@example.com;Tónico de Rosas y Aloe;1;18.00;2025-11-07 08:39:51
+49;Susanita Garcés Esteve;pzurita@example.net;Tónico de Rosas y Aloe;1;18.00;2025-11-09 01:04:33
+50;Odalis Valcárcel Mariño;ignaciocasares@example.net;Mascarilla de Arcilla Detox;1;20.25;2025-11-14 16:31:57
+51;Sergio Baquero Morán;palmira61@example.org;Mascarilla de Arcilla Detox;1;20.25;2025-11-20 15:41:53
+52;Isaac Navarrete-Pallarès;wsolis@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-11-20 16:09:06
+53;Leopoldo Pizarro Salom;abascalagata@example.com;Serum de Vitamina C Pura;1;45.99;2025-11-11 00:17:25
+54;Fernando Molina Arnaiz;nicanor00@example.net;Crema Hidratante Nocturna;1;32.75;2025-11-06 14:00:55
+55;Tere Pablo Saavedra;yperello@example.net;Serum de Vitamina C Pura;1;45.99;2025-10-27 12:53:06
+56;Inmaculada Aguilera Viñas;vrueda@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-11-16 21:00:41
+57;Carmelita Mena Mosquera;belenlosa@example.net;Limpiador Facial de Agua;1;15.50;2025-10-29 22:59:09
+58;Benito Palau Quintero;luisinamarino@example.net;Esencia de Ácido Hialurónico;1;38.40;2025-10-29 14:53:04
+59;Adriana Morales;celestinacozar@example.net;Contorno de Ojos Anti-edad;1;55.00;2025-10-25 20:44:04
+60;Rufino Corral Múgica;rupertocarrion@example.net;Mascarilla de Arcilla Detox;1;20.25;2025-10-25 05:06:14
+61;Odalis Valcárcel Mariño;ignaciocasares@example.net;Esencia de Ácido Hialurónico;1;38.40;2025-11-05 23:43:00
+62;Natalio Linares Zorrilla;suarezpiedad@example.net;Tónico de Rosas y Aloe;1;18.00;2025-11-19 19:55:09
+63;Vicenta Salvador;porcelmalena@example.net;Base de Maquillaje Glow;1;25.00;2025-11-01 03:55:51
+64;Natalio Linares Zorrilla;suarezpiedad@example.net;Mascarilla de Arcilla Detox;1;20.25;2025-11-10 09:34:22
+65;Jesusa Valero Almagro;bernatemigdio@example.com;Contorno de Ojos Anti-edad;1;55.00;2025-11-07 23:09:00
+66;Fernando Molina Arnaiz;nicanor00@example.net;Limpiador Facial de Agua;1;15.50;2025-11-11 21:29:07
+67;Milagros Georgina Arribas Osuna;eballester@example.com;Bálsamo Labial de Miel;1;8.50;2025-11-03 15:12:36
+68;Nazario Barros Andrés;espadaprimitiva@example.net;Tónico de Rosas y Aloe;1;18.00;2025-11-07 09:34:29
+69;Benito Palau Quintero;luisinamarino@example.net;Protector Solar F50 Mineral;1;28.00;2025-11-02 12:56:54
+70;Isidro Viñas-Miguel;hclavero@example.com;Base de Maquillaje Glow;1;25.00;2025-11-09 14:32:15
+71;Sol Pardo Talavera;rhigueras@example.com;Base de Maquillaje Glow;1;25.00;2025-10-26 13:29:31
+72;Sol Pardo Talavera;rhigueras@example.com;Limpiador Facial de Agua;1;15.50;2025-11-10 16:01:10
+73;Pilar Gabriela Sevillano Villar;ruperto15@example.org;Esencia de Ácido Hialurónico;1;38.40;2025-11-22 23:05:58
+74;Rufino Corral Múgica;rupertocarrion@example.net;Esencia de Ácido Hialurónico;1;38.40;2025-10-31 08:26:09
+75;Juan Bautista Vargas Valdés;maxi86@example.com;Bálsamo Labial de Miel;1;8.50;2025-11-06 03:57:11
+76;Débora Irene Puerta Rivera;cabezasgerardo@example.net;Contorno de Ojos Anti-edad;1;55.00;2025-11-07 05:12:53
+77;Jordán del Carbajo;jeronimosalvador@example.com;Tónico de Rosas y Aloe;1;18.00;2025-11-21 19:05:22
+78;Osvaldo del Díez;lucho83@example.org;Protector Solar F50 Mineral;1;28.00;2025-11-11 16:54:20
+79;Tere Pablo Saavedra;yperello@example.net;Protector Solar F50 Mineral;1;28.00;2025-11-07 13:32:44
+80;Juan Bautista Vargas Valdés;maxi86@example.com;Protector Solar F50 Mineral;1;28.00;2025-11-17 10:15:52
+81;Inmaculada Aguilera Viñas;vrueda@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-11-07 17:01:34
+82;Aureliano de Piñol;faustoosorio@example.net;Bálsamo Labial de Miel;1;8.50;2025-11-17 19:08:56
+83;Adriana Morales;celestinacozar@example.net;Bálsamo Labial de Miel;1;8.50;2025-11-16 12:30:20
+84;Eduardo Lumbreras Cuéllar;josefapozo@example.com;Limpiador Facial de Agua;1;15.50;2025-11-15 18:12:03
+85;Jenny Borrás Carlos;hgarzon@example.net;Crema Hidratante Nocturna;1;32.75;2025-11-10 23:06:20
+86;Isaac Navarrete-Pallarès;wsolis@example.com;Serum de Vitamina C Pura;1;45.99;2025-11-04 04:15:09
+87;Ainara Blazquez;mgalvan@example.org;Protector Solar F50 Mineral;1;28.00;2025-11-03 13:18:48
+88;Fernando Molina Arnaiz;nicanor00@example.net;Base de Maquillaje Glow;1;25.00;2025-10-26 02:27:22
+89;Francisca Gelabert Goicoechea;bzamora@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-11-19 11:40:21
+90;Eduardo Lumbreras Cuéllar;josefapozo@example.com;Contorno de Ojos Anti-edad;1;55.00;2025-11-12 10:56:26
+91;Rufino Corral Múgica;rupertocarrion@example.net;Bálsamo Labial de Miel;1;8.50;2025-10-30 08:28:39
+92;Tere Pablo Saavedra;yperello@example.net;Contorno de Ojos Anti-edad;1;55.00;2025-11-19 16:08:03
+93;Paulina Naranjo;ruybustos@example.org;Mascarilla de Arcilla Detox;1;20.25;2025-11-05 21:29:59
+94;Juan Bautista Vargas Valdés;maxi86@example.com;Tónico de Rosas y Aloe;1;18.00;2025-10-31 17:17:41
+95;Jesusa Valero Almagro;bernatemigdio@example.com;Bálsamo Labial de Miel;1;8.50;2025-11-19 00:14:34
+96;Osvaldo del Díez;lucho83@example.org;Protector Solar F50 Mineral;1;28.00;2025-10-27 19:05:24
+97;Isidro Viñas-Miguel;hclavero@example.com;Base de Maquillaje Glow;1;25.00;2025-11-03 05:32:38
+98;Samu Perales;roxanagutierrez@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-10-27 15:09:45
+99;Juan Bautista Vargas Valdés;maxi86@example.com;Serum de Vitamina C Pura;1;45.99;2025-11-06 09:30:24
+100;Trini Sanjuan Carrillo;montserratsaturnina@example.org;Mascarilla de Arcilla Detox;1;20.25;2025-11-07 13:32:39
+101;Isidro Viñas-Miguel;hclavero@example.com;Mascarilla de Arcilla Detox;1;20.25;2025-11-01 18:00:14
+102;Francisca Gelabert Goicoechea;bzamora@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-11-12 08:41:40
+103;Guillermo de Gomez;encarnita35@example.net;Mascarilla de Arcilla Detox;1;20.25;2025-11-10 19:35:05
+104;Débora Irene Puerta Rivera;cabezasgerardo@example.net;Tónico de Rosas y Aloe;1;18.00;2025-11-19 12:46:57
+105;Noé Oliver Cabo;oterosarita@example.com;Crema Hidratante Nocturna;1;32.75;2025-11-08 02:40:12
+106;África Domínguez;franciscorosell@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-11-10 06:57:30
+107;África Domínguez;franciscorosell@example.com;Contorno de Ojos Anti-edad;1;55.00;2025-10-27 12:12:22
+108;Eduardo Lumbreras Cuéllar;josefapozo@example.com;Crema Hidratante Nocturna;1;32.75;2025-10-28 00:00:54
+109;Adriana Morales;celestinacozar@example.net;Base de Maquillaje Glow;1;25.00;2025-10-25 08:18:21
+110;Noé Oliver Cabo;oterosarita@example.com;Limpiador Facial de Agua;1;15.50;2025-11-10 23:35:22
+111;Martina de Benavent;malcantara@example.net;Crema Hidratante Nocturna;1;32.75;2025-10-27 08:27:41
+112;Susanita Garcés Esteve;pzurita@example.net;Contorno de Ojos Anti-edad;1;55.00;2025-11-02 03:41:58
+113;Dolores Calatayud Luján;abadfebe@example.net;Tónico de Rosas y Aloe;1;18.00;2025-11-02 16:21:56
+114;Camilo Criado;santiagojosefina@example.com;Mascarilla de Arcilla Detox;1;20.25;2025-10-31 22:13:07
+115;Fidela Trujillo Rodriguez;opozuelo@example.com;Protector Solar F50 Mineral;1;28.00;2025-11-22 15:17:10
+116;Tere Pablo Saavedra;yperello@example.net;Contorno de Ojos Anti-edad;1;55.00;2025-10-28 13:13:03
+117;Erasmo López Sobrino;blanchvictoria@example.org;Base de Maquillaje Glow;1;25.00;2025-11-22 08:44:02
+118;Guillermo de Gomez;encarnita35@example.net;Protector Solar F50 Mineral;1;28.00;2025-11-04 17:50:32
+119;Anselmo de Mármol;odalishuerta@example.com;Serum de Vitamina C Pura;1;45.99;2025-10-27 03:11:29
+120;Eduardo Lumbreras Cuéllar;josefapozo@example.com;Tónico de Rosas y Aloe;1;18.00;2025-10-31 00:42:51
+121;Martina de Benavent;malcantara@example.net;Contorno de Ojos Anti-edad;1;55.00;2025-11-09 02:00:02
+122;Trini Sanjuan Carrillo;montserratsaturnina@example.org;Crema Hidratante Nocturna;1;32.75;2025-11-11 04:57:24
+123;Candelario Arias Mayol;lucasanguita@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-11-10 23:38:51
+124;Calixto Mora Salvador;ilujan@example.org;Serum de Vitamina C Pura;1;45.99;2025-10-25 01:02:40
+125;Leopoldo Pizarro Salom;abascalagata@example.com;Serum de Vitamina C Pura;1;45.99;2025-11-08 02:30:33
+126;Noé Oliver Cabo;oterosarita@example.com;Base de Maquillaje Glow;1;25.00;2025-11-05 02:12:33
+127;Vicenta Salvador;porcelmalena@example.net;Base de Maquillaje Glow;1;25.00;2025-11-20 10:54:56
+128;Francisca Gelabert Goicoechea;bzamora@example.com;Mascarilla de Arcilla Detox;1;20.25;2025-11-19 08:36:24
+129;Isaac Navarrete-Pallarès;wsolis@example.com;Base de Maquillaje Glow;1;25.00;2025-11-06 01:56:06
+130;Noa Moya;calixto36@example.org;Base de Maquillaje Glow;1;25.00;2025-11-18 20:31:57
+131;Adriana Morales;celestinacozar@example.net;Contorno de Ojos Anti-edad;1;55.00;2025-11-23 00:21:51
+132;Noé Oliver Cabo;oterosarita@example.com;Tónico de Rosas y Aloe;1;18.00;2025-10-29 23:01:26
+133;Juan Bautista Vargas Valdés;maxi86@example.com;Protector Solar F50 Mineral;1;28.00;2025-11-01 10:09:52
+134;Adriana Morales;celestinacozar@example.net;Tónico de Rosas y Aloe;1;18.00;2025-11-08 07:45:15
+135;Débora Irene Puerta Rivera;cabezasgerardo@example.net;Base de Maquillaje Glow;1;25.00;2025-11-01 10:16:17
+136;Milagros Georgina Arribas Osuna;eballester@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-11-05 19:08:40
+137;África Domínguez;franciscorosell@example.com;Mascarilla de Arcilla Detox;1;20.25;2025-10-28 01:59:33
+138;Fidela Trujillo Rodriguez;opozuelo@example.com;Protector Solar F50 Mineral;1;28.00;2025-11-18 09:53:25
+139;Benito Palau Quintero;luisinamarino@example.net;Contorno de Ojos Anti-edad;1;55.00;2025-11-13 09:04:45
+140;Dolores Calatayud Luján;abadfebe@example.net;Contorno de Ojos Anti-edad;1;55.00;2025-11-04 08:58:30
+141;Inmaculada Aguilera Viñas;vrueda@example.com;Mascarilla de Arcilla Detox;1;20.25;2025-11-21 05:15:11
+142;Pilar Gabriela Sevillano Villar;ruperto15@example.org;Mascarilla de Arcilla Detox;1;20.25;2025-11-17 22:55:34
+143;Eduardo Lumbreras Cuéllar;josefapozo@example.com;Base de Maquillaje Glow;1;25.00;2025-11-16 23:15:24
+144;Carmelita Mena Mosquera;belenlosa@example.net;Tónico de Rosas y Aloe;1;18.00;2025-11-13 06:07:33
+145;Calixto Mora Salvador;ilujan@example.org;Base de Maquillaje Glow;1;25.00;2025-11-05 00:25:51
+146;Candelario Arias Mayol;lucasanguita@example.com;Tónico de Rosas y Aloe;1;18.00;2025-10-29 19:10:51
+147;Francisca Gelabert Goicoechea;bzamora@example.com;Contorno de Ojos Anti-edad;1;55.00;2025-10-31 15:18:52
+148;Camilo Criado;santiagojosefina@example.com;Serum de Vitamina C Pura;1;45.99;2025-11-17 22:38:07
+149;Leopoldo Pizarro Salom;abascalagata@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-11-16 12:15:48
+150;Martina de Benavent;malcantara@example.net;Contorno de Ojos Anti-edad;1;55.00;2025-10-31 11:51:12
+151;Isidro Viñas-Miguel;hclavero@example.com;Mascarilla de Arcilla Detox;1;20.25;2025-11-06 22:57:48
+152;Jesusa Valero Almagro;bernatemigdio@example.com;Mascarilla de Arcilla Detox;1;20.25;2025-11-01 00:13:14
+153;Lalo Carretero-Catalá;gboix@example.org;Limpiador Facial de Agua;1;15.50;2025-10-28 19:07:22
+154;Osvaldo del Díez;lucho83@example.org;Mascarilla de Arcilla Detox;1;20.25;2025-11-04 00:33:20
+155;Fidela Trujillo Rodriguez;opozuelo@example.com;Tónico de Rosas y Aloe;1;18.00;2025-10-27 11:48:53
+156;Inmaculada Aguilera Viñas;vrueda@example.com;Serum de Vitamina C Pura;1;45.99;2025-11-15 12:41:54
+157;Samu Perales;roxanagutierrez@example.com;Serum de Vitamina C Pura;1;45.99;2025-10-31 06:46:00
+158;Jordán del Carbajo;jeronimosalvador@example.com;Contorno de Ojos Anti-edad;1;55.00;2025-11-05 04:17:57
+159;Martina de Benavent;malcantara@example.net;Mascarilla de Arcilla Detox;1;20.25;2025-10-25 09:30:25
+160;Débora Irene Puerta Rivera;cabezasgerardo@example.net;Crema Hidratante Nocturna;1;32.75;2025-10-27 00:54:01
+161;Odalis Valcárcel Mariño;ignaciocasares@example.net;Mascarilla de Arcilla Detox;1;20.25;2025-11-16 11:40:54
+162;Jesusa Valero Almagro;bernatemigdio@example.com;Limpiador Facial de Agua;1;15.50;2025-10-30 11:25:16
+163;Guillermo de Gomez;encarnita35@example.net;Esencia de Ácido Hialurónico;1;38.40;2025-11-08 21:21:44
+164;Jenny Borrás Carlos;hgarzon@example.net;Serum de Vitamina C Pura;1;45.99;2025-11-17 19:31:29
+165;Pilar Gabriela Sevillano Villar;ruperto15@example.org;Esencia de Ácido Hialurónico;1;38.40;2025-11-03 16:02:04
+166;Candelario Arias Mayol;lucasanguita@example.com;Contorno de Ojos Anti-edad;1;55.00;2025-10-27 17:04:11
+167;Encarna Barriga-Valle;mirandaluis-miguel@example.com;Base de Maquillaje Glow;1;25.00;2025-11-08 05:47:31
+168;Sol Pardo Talavera;rhigueras@example.com;Contorno de Ojos Anti-edad;1;55.00;2025-11-18 04:24:17
+169;Tere Pablo Saavedra;yperello@example.net;Serum de Vitamina C Pura;1;45.99;2025-11-09 02:35:22
+170;Natalio Linares Zorrilla;suarezpiedad@example.net;Crema Hidratante Nocturna;1;32.75;2025-11-01 05:41:37
+171;Paulina Naranjo;ruybustos@example.org;Mascarilla de Arcilla Detox;1;20.25;2025-11-11 14:24:18
+172;Juan Bautista Vargas Valdés;maxi86@example.com;Contorno de Ojos Anti-edad;1;55.00;2025-11-19 18:34:37
+173;Sergio Baquero Morán;palmira61@example.org;Limpiador Facial de Agua;1;15.50;2025-11-05 15:09:33
+174;Ainara Blazquez;mgalvan@example.org;Serum de Vitamina C Pura;1;45.99;2025-11-18 09:52:26
+175;Calixto Mora Salvador;ilujan@example.org;Serum de Vitamina C Pura;1;45.99;2025-11-07 10:53:23
+176;Débora Irene Puerta Rivera;cabezasgerardo@example.net;Serum de Vitamina C Pura;1;45.99;2025-11-09 05:31:13
+177;Fidela Trujillo Rodriguez;opozuelo@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-11-01 20:54:50
+178;Erasmo López Sobrino;blanchvictoria@example.org;Mascarilla de Arcilla Detox;1;20.25;2025-11-01 10:53:40
+179;Sol Pardo Talavera;rhigueras@example.com;Bálsamo Labial de Miel;1;8.50;2025-10-29 11:17:14
+180;Nico Cadenas-Alberto;hroldan@example.org;Serum de Vitamina C Pura;1;45.99;2025-11-15 12:47:03
+181;África Domínguez;franciscorosell@example.com;Esencia de Ácido Hialurónico;1;38.40;2025-11-17 22:14:36
+182;Trini Beltran Sobrino;urevilla@example.org;Mascarilla de Arcilla Detox;1;20.25;2025-11-09 14:53:20
+183;Benito Palau Quintero;luisinamarino@example.net;Tónico de Rosas y Aloe;1;18.00;2025-10-30 04:53:34
+184;Ainara Blazquez;mgalvan@example.org;Crema Hidratante Nocturna;1;32.75;2025-10-29 11:54:52
+185;Noé Oliver Cabo;oterosarita@example.com;Serum de Vitamina C Pura;1;45.99;2025-10-24 05:08:48
+186;Martina de Benavent;malcantara@example.net;Bálsamo Labial de Miel;1;8.50;2025-11-18 06:19:26
+187;África Domínguez;franciscorosell@example.com;Serum de Vitamina C Pura;1;45.99;2025-11-03 17:05:06
+188;Eduardo Lumbreras Cuéllar;josefapozo@example.com;Limpiador Facial de Agua;1;15.50;2025-11-10 16:14:21
+189;Natalio Linares Zorrilla;suarezpiedad@example.net;Protector Solar F50 Mineral;1;28.00;2025-10-29 14:20:59
+190;Eduardo Lumbreras Cuéllar;josefapozo@example.com;Base de Maquillaje Glow;1;25.00;2025-11-02 19:57:47
+191;Jenny Borrás Carlos;hgarzon@example.net;Crema Hidratante Nocturna;1;32.75;2025-11-19 11:11:37
+192;Susanita Garcés Esteve;pzurita@example.net;Mascarilla de Arcilla Detox;1;20.25;2025-10-26 13:01:21
+193;Inmaculada Aguilera Viñas;vrueda@example.com;Bálsamo Labial de Miel;1;8.50;2025-11-07 03:15:48
+194;Leopoldo Pizarro Salom;abascalagata@example.com;Protector Solar F50 Mineral;1;28.00;2025-11-03 23:24:35
+195;Nazario Barros Andrés;espadaprimitiva@example.net;Serum de Vitamina C Pura;1;45.99;2025-11-10 22:58:36
+196;Nazario Barros Andrés;espadaprimitiva@example.net;Serum de Vitamina C Pura;1;45.99;2025-11-09 04:17:12
+197;Lalo Carretero-Catalá;gboix@example.org;Tónico de Rosas y Aloe;1;18.00;2025-11-12 07:40:06
+198;Trini Marín Escolano;cristina48@example.org;Mascarilla de Arcilla Detox;1;20.25;2025-11-14 22:25:34
+199;Úrsula Chacón;vmenendez@example.org;Contorno de Ojos Anti-edad;1;55.00;2025-11-13 19:54:46
+200;Nazario Barros Andrés;espadaprimitiva@example.net;Serum de Vitamina C Pura;1;45.99;2025-10-30 08:23:34
